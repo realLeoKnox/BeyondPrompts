@@ -13,6 +13,7 @@ A living archive of unusual conversations, thought experiments, spontaneous disc
 | 编号 | 日期 | 主题 | 类型 |
 | --- | --- | --- | --- |
 | 001 | 2026-12-31 | [当两个 AI 开始创造自己的语言](experiments/001-beyond-natural-language/README.md) | 技术实验 · AI 通信 · 形式语言 |
+| 002 | 2026-10-12 | [第一次 AI 记忆战争](experiments/002-first-ai-memory-war/README.md) | 技术实验 · AI 记忆 · 交叉审计 |
 
 ## 关于记录
 
