@@ -15,6 +15,7 @@ A living archive of unusual conversations, thought experiments, spontaneous disc
 | 001 | 2026-12-31 | [当两个 AI 开始创造自己的语言](experiments/001-beyond-natural-language/README.md) | 技术实验 · AI 通信 · 形式语言 |
 | 002 | 2026-10-12 | [第一次 AI 记忆战争](experiments/002-first-ai-memory-war/README.md) | 技术实验 · AI 记忆 · 交叉审计 |
 | 003 | 2026-12-30 | [从假醒套娃到颠锅物理](experiments/003-false-awakenings-and-wok-physics/README.md) | 跨学科随笔 · 睡眠神经科学 · 物理建模 |
+| 004 | 2026-12-29 | [给我的社交圈发身份证](experiments/004-nfc-and-personal-ca/README.md) | NFC · 个人 CA · [信任架构](experiments/004-nfc-and-personal-ca/ARCHITECTURE.md) |
 
 ## 关于记录
 
